@@ -1,0 +1,11 @@
+ INLINE FUNCTION :-
+ . inline function the syntax for  code goes like this 
+  
+  inline (returntype) (functionname) ()
+
+ . The inline function is very simple to a normal function but this inline keyword simply copies the statement 
+  given in your user defined function to your main function and perform output or operation in a very efficient way
+  Hence inline function comparibility reduces execution time .
+
+
+
